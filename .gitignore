@@ -22,3 +22,18 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# VSCode
+.vscode/
+
+# lockfiles
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# logs
+logs
+*.log
+
+# OS files
+Thumbs.db

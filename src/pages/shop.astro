@@ -1,0 +1,112 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Banner from '../components/Banner.astro';
+
+---
+
+<Layout title="Tienda">
+  <link slot="head" href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script slot="head" src="/assets/js/shop.js" defer></script>
+
+  <Banner slot="banner"
+    title="Nuestra Tienda"
+    subtitle="Descubre nuestra selección de cafés premium"
+    imagePath="/assets/thumb-1920-1058216.jpg"
+  />
+
+  <section class="shop-section">
+    <div class="shop-filters">
+      <h3>Filtrar por:</h3>
+      <div class="filter-group">
+        <h4>Tipo de Café</h4>
+        <label><input type="checkbox" name="type" value="espresso"> Espresso</label>
+        <label><input type="checkbox" name="type" value="americano"> Americano</label>
+        <label><input type="checkbox" name="type" value="latte"> Latte</label>
+        <label><input type="checkbox" name="type" value="cappuccino"> Cappuccino</label>
+      </div>
+      <div class="filter-group">
+        <h4>Precio</h4>
+        <label><input type="radio" name="price" value="0-2.5"> 0€ - 2.50€</label>
+        <label><input type="radio" name="price" value="2.5-3.5"> 2.50€ - 3.50€</label>
+        <label><input type="radio" name="price" value="3.5-4"> 3.50€ - 4.00€</label>
+      </div>
+    </div>
+
+        <div class="shop-products">
+          <div class="products-header">
+            <h2>Nuestros Cafés</h2>
+            <select class="sort-select">
+              <option value="popular">Más populares</option>
+              <option value="price-low">Precio: Menor a Mayor</option>
+              <option value="price-high">Precio: Mayor a Menor</option>
+              <option value="name">Nombre A-Z</option>
+            </select>
+          </div>
+
+      <div class="imagen_cafe">
+        <div class="coffee-card">
+          <img src="/assets/coffee-item-1.png" alt="Americano">
+          <h3>Americano Premium</h3>
+          <p>El café americano es una bebida que se prepara al agregar agua caliente al espresso, lo que da como resultado una bebida más suave y menos concentrada que el espresso puro.</p>
+          <div class="coffee-price">
+            <span class="price">2.50€</span>
+            <button class="add-to-cart">Agregar al carrito</button>
+          </div>
+        </div>
+
+        <div class="coffee-card">
+          <img src="/assets/coffee-item-2.png" alt="Capuchino">
+          <h3>Capuchino Especial</h3>
+          <p>El capuchino es una bebida de café italiana que se prepara con partes iguales de espresso, leche vaporizada y espuma de leche.</p>
+          <div class="coffee-price">
+            <span class="price">3.50€</span>
+            <button class="add-to-cart">Agregar al carrito</button>
+          </div>
+        </div>
+
+        <div class="coffee-card">
+          <img src="/assets/coffee-item-3.png" alt="Latte">
+          <h3>Latte Artesanal</h3>
+          <p>El latte, también conocido como café con leche, es una bebida de café que se prepara con una base de espresso y una mayor cantidad de leche vaporizada.</p>
+          <div class="coffee-price">
+            <span class="price">3.25€</span>
+            <button class="add-to-cart">Agregar al carrito</button>
+          </div>
+        </div>
+
+        <div class="coffee-card">
+          <img src="/assets/coffee-item-1.png" alt="Espresso">
+          <h3>Espresso Clásico</h3>
+          <p>Nuestro espresso clásico ofrece un sabor intenso y aromático, perfecto para los amantes del café fuerte y concentrado.</p>
+          <div class="coffee-price">
+            <span class="price">2.00€</span>
+            <button class="add-to-cart">Agregar al carrito</button>
+          </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-2.png" alt="Mocca" loading="lazy" decoding="async">
+              <h3>Mocca Especial</h3>
+              <p>Una deliciosa combinación de espresso, chocolate y leche vaporizada, coronada con crema batida y polvo de cacao.</p>
+              <div class="coffee-price">
+                <span class="price">3.75€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-3.png" alt="Café Helado" loading="lazy" decoding="async">
+              <h3>Café Helado</h3>
+              <p>Refrescante café helado preparado con nuestro espresso especial, leche fría y hielo, perfecto para los días calurosos.</p>
+              <div class="coffee-price">
+                <span class="price">3.25€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>

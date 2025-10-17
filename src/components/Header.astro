@@ -1,0 +1,64 @@
+---
+---
+<header>
+  <h1 class="logo_principal">Coffetef</h1>
+  <nav class="barra_inicial">
+    <a href="/">Inicio</a>
+    <a href="/shop">Compra</a>
+    <a href="/login">Iniciar sesión</a>
+    <a href="/blog">Blog</a>
+  </nav>
+</header>
+
+<style>
+
+header {
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+	padding: 24px 0 16px 0;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+
+.logo_principal {
+	font-size: 2rem;
+	font-weight: 700;
+	letter-spacing: 2px;
+	margin-left: 40px;
+}
+
+.barra_inicial {
+	display: flex;
+	gap: 32px;
+	margin-right: 40px;
+}
+.barra_inicial a {
+	font-size: 1.1rem;
+	font-weight: 500;
+	color: #222;
+	text-decoration: none;
+	position: relative;
+	transition: color 0.2s;
+}
+.barra_inicial a:hover {
+	color: #b6895b;
+}
+.barra_inicial a::after {
+	content: '';
+	position: absolute;
+	bottom: -5px;
+	left: 0;
+	width: 0;
+	height: 2px;
+	background: #b6895b;
+	transition: width 0.3s ease;
+}
+.barra_inicial a:hover::after {
+	width: 100%;
+}
+</style>

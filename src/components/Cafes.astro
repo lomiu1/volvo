@@ -1,0 +1,459 @@
+---
+---
+
+<section class="shop-section">
+        <div class="shop-filters">
+          <h3>Filtrar por:</h3>
+          <div class="filter-group">
+            <h4>Tipo de Café</h4>
+            <label><input type="checkbox" name="type" value="espresso"> Espresso</label>
+            <label><input type="checkbox" name="type" value="americano"> Americano</label>
+            <label><input type="checkbox" name="type" value="latte"> Latte</label>
+            <label><input type="checkbox" name="type" value="cappuccino"> Cappuccino</label>
+          </div>
+          <div class="filter-group">
+              <h4>Precio</h4>
+              <label><input type="radio" name="price" value="0-2.5"> 0€ - 2.50€</label>
+              <label><input type="radio" name="price" value="2.5-3.5"> 2.50€ - 3.50€</label>
+              <label><input type="radio" name="price" value="3.5-4"> 3.50€ - 4.00€</label>
+          </div>
+        </div>
+
+        <div class="shop-products">
+          <div class="products-header">
+            <h2>Nuestros Cafés</h2>
+            <select class="sort-select">
+              <option value="popular">Más populares</option>
+              <option value="price-low">Precio: Menor a Mayor</option>
+              <option value="price-high">Precio: Mayor a Menor</option>
+              <option value="name">Nombre A-Z</option>
+            </select>
+          </div>
+
+          <div class="imagen_cafe">
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-1.png" alt="Americano" loading="lazy" decoding="async">
+              <h3>Americano Premium</h3>
+              <p>El café americano es una bebida que se prepara al agregar agua caliente al espresso, lo que da como resultado una bebida más suave y menos concentrada que el espresso puro.</p>
+              <div class="coffee-price">
+                <span class="price">2.50€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-2.png" alt="Capuchino" loading="lazy" decoding="async">
+              <h3>Capuchino Especial</h3>
+              <p>El capuchino es una bebida de café italiana que se prepara con partes iguales de espresso, leche vaporizada y espuma de leche.</p>
+              <div class="coffee-price">
+                <span class="price">3.50€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-3.png" alt="Latte" loading="lazy" decoding="async">
+              <h3>Latte Artesanal</h3>
+              <p>El latte, también conocido como café con leche, es una bebida de café que se prepara con una base de espresso y una mayor cantidad de leche vaporizada.</p>
+              <div class="coffee-price">
+                <span class="price">3.25€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-1.png" alt="Espresso" loading="lazy" decoding="async">
+              <h3>Espresso Clásico</h3>
+              <p>Nuestro espresso clásico ofrece un sabor intenso y aromático, perfecto para los amantes del café fuerte y concentrado.</p>
+              <div class="coffee-price">
+                <span class="price">2.00€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-2.png" alt="Mocca" loading="lazy" decoding="async">
+              <h3>Mocca Especial</h3>
+              <p>Una deliciosa combinación de espresso, chocolate y leche vaporizada, coronada con crema batida y polvo de cacao.</p>
+              <div class="coffee-price">
+                <span class="price">3.75€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+
+            <div class="coffee-card">
+              <img src="/assets/coffee-item-3.png" alt="Café Helado" loading="lazy" decoding="async">
+              <h3>Café Helado</h3>
+              <p>Refrescante café helado preparado con nuestro espresso especial, leche fría y hielo, perfecto para los días calurosos.</p>
+              <div class="coffee-price">
+                <span class="price">3.25€</span>
+                <button class="add-to-cart">Agregar al carrito</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+<style>
+    
+/* Shop Styles */
+.shop-banner h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #fff;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+    padding: 0 1rem;
+}
+
+.shop-section {
+    display: flex;
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    position: relative;
+    flex-direction: row;
+}
+
+/* Ajuste del menú lateral */
+.shop-filters {
+    position: sticky;
+    top: 2rem;
+    height: fit-content;
+    align-self: flex-start;
+    width: 250px;
+    transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .shop-section {
+        flex-direction: column;
+    }
+
+    .shop-filters {
+        width: 100%;
+        position: relative;
+        top: 0;
+        margin-bottom: 2rem;
+        padding: 1rem;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .filter-group {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 0.5rem;
+    }
+}
+
+.shop-filters {
+    flex: 0 0 250px;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.shop-filters h3 {
+    color: #442b1e;
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.filter-group {
+    margin-bottom: 1.5rem;
+}
+
+.filter-group h4 {
+    color: #5c3d2e;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #666;
+    cursor: pointer;
+}
+
+.filter-group input[type="checkbox"],
+.filter-group input[type="radio"] {
+    margin-right: 0.5rem;
+}
+
+.shop-products {
+    flex: 1;
+    min-width: 0; /* Previene desbordamiento */
+}
+
+/* Ajuste del grid de productos */
+.imagen_cafe {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+@media (min-width: 1200px) {
+    .imagen_cafe {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.products-header h2 {
+    color: #442b1e;
+    font-size: 1.8rem;
+}
+
+.sort-select {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #5c3d2e;
+    background: #fff;
+    cursor: pointer;
+}
+
+.coffee-price {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f0e6dd;
+    text-align: center;
+}
+
+/* Estilos del carrito */
+.cart-icon {
+    position: relative;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.cart-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #b6895b;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.cart-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: min(400px, 100%);
+    height: 100vh;
+    background: white;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+    transition: right 0.3s ease;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+.imagen_cafe {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 48px;
+    margin-top: 32px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.coffee-card {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.coffee-card img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.coffee-card img:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 32px rgba(182,137,91,0.18);
+}
+.coffee-card h3 {
+    margin-top: 18px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+.coffee-card p {
+    margin-top: 10px;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+    .imagen_cafe {
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+    }
+}
+
+.cart-sidebar.open {
+    right: 0;
+}
+
+.cart-header {
+    padding: 1rem;
+    border-bottom: 1px solid #f0e6dd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #442b1e;
+}
+
+.cart-items {
+    padding: 1rem;
+    overflow-y: auto;
+    max-height: calc(100vh - 150px);
+}
+
+.cart-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f0e6dd;
+}
+
+.cart-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-item-price {
+    color: #8b5e3c;
+    font-weight: 600;
+}
+
+.cart-footer {
+    padding: 1rem;
+    border-top: 1px solid #f0e6dd;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: white;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: #442b1e;
+}
+
+.checkout-button {
+    width: 100%;
+    padding: 1rem;
+    background: #b6895b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.checkout-button:hover {
+    background: #8b5e3c;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #8b5e3c;
+}
+
+.add-to-cart {
+    background: #b6895b;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: #8b5e3c;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .shop-section {
+        flex-direction: column;
+    }
+
+    .shop-filters {
+        flex: none;
+        width: 100%;
+    }
+
+    .products-header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+}
+</style>

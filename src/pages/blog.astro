@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Banner from '../components/Banner.astro';
+---
+
+<Layout title="Blog">
+  <Banner slot="banner"
+    title="Nuestro Blog"
+    subtitle="Historias, recetas y todo lo relacionado con el café de especialidad"
+    imagePath="/assets/thumb-1920-1058216.jpg"
+  />
+
+  <div class="blog-container">
+    <div class="blog-list">
+      <article class="blog-post">
+        <h2>¿Por qué el café de especialidad es diferente?</h2>
+        <div class="meta">Publicado el 16 de octubre de 2025 · por Coffetef</div>
+        <p>El café de especialidad se cultiva en condiciones óptimas, se selecciona a mano y se tuesta cuidadosamente para resaltar sus mejores notas. Descubre cómo elegir un café de calidad y cómo influye el origen en el sabor.</p>
+        <a class="read-more" href="#">Leer más</a>
+      </article>
+      <article class="blog-post">
+        <h2>Receta fácil: Café helado en casa</h2>
+        <div class="meta">Publicado el 10 de octubre de 2025 · por Coffetef</div>
+        <p>¿Quieres preparar un café helado delicioso y refrescante? Solo necesitas café fuerte, hielo, leche y un toque de azúcar. Aprende el paso a paso para disfrutarlo en minutos.</p>
+        <a class="read-more" href="#">Leer más</a>
+      </article>
+      <article class="blog-post">
+        <h2>Beneficios de tomar café moderadamente</h2>
+        <div class="meta">Publicado el 2 de octubre de 2025 · por Coffetef</div>
+        <p>El café no solo es delicioso, también puede aportar antioxidantes y mejorar la concentración. Descubre por qué una taza al día puede ser parte de un estilo de vida saludable.</p>
+        <a class="read-more" href="#">Leer más</a>
+      </article>
+    </div>
+  </div>
+</Layout>

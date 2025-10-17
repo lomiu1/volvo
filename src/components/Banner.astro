@@ -1,0 +1,82 @@
+---
+interface Props {
+  title: string;
+  subtitle: string;
+  imagePath?: string;
+}
+
+const { title, subtitle, imagePath = "/assets/thumb-1920-1058216.jpg" } = Astro.props;
+---
+<div class="main_banner">
+	<img src="/ban.jpg" alt={`banner de ${title}`} loading="lazy" decoding="async">
+	<div class="content">
+		<h1>{title}</h1>
+		<p>{subtitle}</p>
+		<slot /> <!-- Para contenido adicional como botones -->
+	</div>
+</div>
+
+<style>
+
+main {
+	width: 100%;
+	min-height: 100vh;
+}
+
+.main_banner {
+	position: relative;
+	width: 100vw;
+	height: 60vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: #222;
+	overflow: hidden;
+}
+
+.main_banner img {
+	position: absolute;
+	top: 0; left: 0; width: 100%; height: 100%;
+	object-fit: cover;
+	opacity: 0.6;
+	z-index: 1;
+	pointer-events: none; /* allow clicks to pass through background image */
+}
+
+.main_banner h1 {
+	color: #fff;
+	font-size: 3rem;
+	font-weight: 700;
+	margin-bottom: 1rem;
+	text-align: center;
+	z-index: 2;
+	text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.main_banner p {
+	color: #fff;
+	font-size: 1.5rem;
+	font-weight: 400;
+	text-align: center;
+	z-index: 2;
+	text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+	margin-bottom: 2rem;
+}
+
+/* Ensure banner content sits above the background image and is interactive */
+.main_banner .content{
+	position: relative; /* creates stacking context so z-index applies */
+	z-index: 60; /* ensure banner content is above header and overlays */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+}
+
+.main_banner .content a{
+	position: relative;
+	z-index: 4;
+	cursor: pointer;
+}
+</style>

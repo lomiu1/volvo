@@ -1,0 +1,35 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Banner from '../components/Banner.astro';
+
+const handleSubmit = `
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelector('.login-container').addEventListener('submit', function(e) {
+      e.preventDefault();
+      window.location.href = '/';
+    });
+  });
+`;
+---
+
+<Layout title="Iniciar sesión">
+  <script slot="head" set:html={handleSubmit} />
+
+  <Banner slot="banner"
+    title="Área de Miembros"
+    subtitle="Accede a tu cuenta para disfrutar de beneficios exclusivos"
+    imagePath="/assets/thumb-1920-1058216.jpg"
+  />
+  <form class="login-container">
+    <h2>Iniciar sesión</h2>
+    <div>
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" required autocomplete="username">
+    </div>
+    <div>
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" name="password" required autocomplete="current-password">
+    </div>
+    <button type="submit">Entrar</button>
+  </form>
+</Layout>

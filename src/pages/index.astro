@@ -1,11 +1,35 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Banner from '../components/Banner.astro';
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Inicio">
+  <Banner slot="banner"
+    title="Bienvenidos a Coffetef"
+    subtitle="Serviendo café de especialidad desde siempre"
+  >
+  <a class="shop_button" href="/shop" rel="prefetch">Tienda</a>
+  </Banner>
+
+  <article>
+    <h2>Creemos que mereces una buena taza de nuestras especialidades</h2>
+    <p>Nuestras variedades para usted</p>
+    <div class="imagen_cafe">
+      <div class="coffee-card">
+        <img src="/assets/coffee-item-1.png" alt="Americano" width="220" height="220" loading="lazy" decoding="async">
+        <h3>Americano</h3>
+        <p>El café americano es una bebida que se prepara al agregar agua caliente al espresso, lo que da como resultado una bebida más suave y menos concentrada que el espresso puro.</p>
+      </div>
+      <div class="coffee-card">
+  <img src="ban.png" alt="Capuchino" width="220" height="220" loading="lazy" decoding="async">
+        <h3>Capuchino</h3>
+        <p>El capuchino es una bebida de café italiana que se prepara con partes iguales de espresso, leche vaporizada y espuma de leche.</p>
+      </div>
+      <div class="coffee-card">
+  <img src="/assets/coffee-item-3.png" alt="Latte" width="220" height="220" loading="lazy" decoding="async">
+        <h3>Latte</h3>
+        <p>El latte, también conocido como café con leche, es una bebida de café que se prepara con una base de espresso y una mayor cantidad de leche vaporizada en comparación con el capuchino.</p>
+      </div>
+    </div>
+  </article>
 </Layout>
