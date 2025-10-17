@@ -1,46 +1,21 @@
-# Astro Starter Kit: Basics
+# Cafetería Web - Astro
 
-```sh
-npm create astro@latest -- --template basics
-```
+Desarrollo de una página web de una cafetería usando el framework Astro.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+---
 
-## 🚀 Project Structure
+## Descripción
 
-Inside of your Astro project, you'll see the following folders and files:
+Este proyecto consiste en una página web sencilla para una cafetería, hecha con Astro. El objetivo era mostrar información relevante sobre el local y sus servicios en una estructura moderna y fácil de modificar.
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+## Estado del proyecto
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+- Se logró implementar la estructura principal y las secciones clave usando Astro.
+- Hubo muchas complicaciones en la gestión de imágenes (no se logró integrar correctamente).
+- La sección de JavaScript quedó sin implementarse tras varios intentos fallidos.
+- El resultado final es una página estática funcional pero con áreas pendientes de mejorar.
 
-## 🧞 Commands
+## Instalación
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+1. Clona el repositorio.
+2. Instala las dependencias con:
