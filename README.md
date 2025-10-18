@@ -14,8 +14,3 @@ Este proyecto consiste en una página web sencilla para una cafetería, hecha co
 - Hubo muchas complicaciones en la gestión de imágenes (no se logró integrar correctamente).
 - La sección de JavaScript quedó sin implementarse tras varios intentos fallidos.
 - El resultado final es una página estática funcional pero con áreas pendientes de mejorar.
-
-## Instalación
-
-1. Clona el repositorio.
-2. Instala las dependencias con:
